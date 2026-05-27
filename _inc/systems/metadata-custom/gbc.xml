@@ -1,0 +1,13 @@
+<theme>
+   <variables>
+      <systemColor>EFC200</systemColor>
+   </variables>
+   <view name="system">
+      <text name="system-title-1-line">
+         <text>Gameboy Color</text>
+      </text>
+      <carousel name="system-carousel">
+         <text>Nintendo GBC</text>
+      </carousel>
+   </view>
+</theme>

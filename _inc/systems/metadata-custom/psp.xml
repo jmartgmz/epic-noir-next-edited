@@ -1,0 +1,10 @@
+<theme>
+   <view name="system">
+      <text name="system-title-1-line">
+         <text>Playstation Portable</text>
+      </text>
+      <carousel name="system-carousel">
+         <text>Sony PSP</text>
+      </carousel>
+   </view>
+</theme>
